@@ -2,7 +2,7 @@
 
 # ULPI Marketplace
 
-**One catalog. Two agents. Plugins that stay in their own repos.**
+**One catalog. Two harnesses. Plugins that stay in their own repos.**
 
 A plugin marketplace for **Claude Code** and **Codex** — every plugin is referenced by URL, so each
 one lives and ships from its own repository. Nothing is vendored or duplicated here.

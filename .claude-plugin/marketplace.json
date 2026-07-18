@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ulpi",
+  "description": "ULPI plugins for Claude Code — autonomous engineering and cross-agent build/review handoff. Each plugin lives in its own repo; this marketplace just references them.",
+  "owner": {
+    "name": "ulpi.io",
+    "url": "https://github.com/ulpi-io"
+  },
+  "plugins": [
+    {
+      "name": "handoff",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ulpi-io/handoff.git"
+      },
+      "description": "Hand off a build or review to another one-shot headless agent — Codex, Grok, Kiro, Claude, opencode, or Cursor — over one uniform, fail-closed contract.",
+      "homepage": "https://github.com/ulpi-io/handoff",
+      "license": "MIT",
+      "keywords": ["handoff", "delegate", "codex", "grok", "kiro", "claude", "opencode", "cursor", "review", "build", "agents"]
+    },
+    {
+      "name": "autonomous-engineering",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ulpi-io/skills-autonomous-engineering.git"
+      },
+      "description": "The software delivery lifecycle as autonomous, loop- and workflow-driven phases: auto-spec → auto-plan → auto-build → auto-simplify → auto-test → auto-review → auto-performance → auto-ship, plus converge-loop / adversarial-verify / checkpoint-resume / fan-out-work / budget-guard primitives, deterministic guard hooks, and runnable Workflow templates.",
+      "homepage": "https://github.com/ulpi-io/skills-autonomous-engineering",
+      "license": "MIT",
+      "keywords": ["autonomous", "agents", "loops", "goals", "workflow", "delivery", "spec", "plan", "build", "test", "review", "ship"]
+    }
+  ]
+}

@@ -19,7 +19,7 @@ one lives and ships from its own repository. Nothing is vendored or duplicated h
 
 | Plugin | What it does | Repo |
 |:--|:--|:--|
-| **`handoff`** | Hand off a **build** or **review** to another one-shot headless agent — Codex, Grok, Kiro, Claude, opencode, or Cursor — over a single uniform, fail-closed contract. | [ulpi-io/handoff](https://github.com/ulpi-io/handoff) |
+| **`handoff`** | Hand off a **build** or **review** to another one-shot headless agent — Codex, Grok, Kiro, Claude, opencode, or Cursor — over a single uniform, fail-closed contract. | [ulpi-io/plugin-handoff](https://github.com/ulpi-io/plugin-handoff) |
 | **`autonomous-engineering`** | The software-delivery lifecycle as **autonomous, loop-driven phases** — spec → plan → build → simplify → test → review → performance → ship — with fail-closed gates, deterministic enforcement hooks, and a self-improving learn/map loop. | [ulpi-io/skills-autonomous-engineering](https://github.com/ulpi-io/skills-autonomous-engineering) |
 
 ---

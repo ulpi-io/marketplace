@@ -11,10 +11,10 @@
       "name": "handoff",
       "source": {
         "source": "url",
-        "url": "https://github.com/ulpi-io/handoff.git"
+        "url": "https://github.com/ulpi-io/plugin-handoff.git"
       },
       "description": "Hand off a build or review to another one-shot headless agent — Codex, Grok, Kiro, Claude, opencode, or Cursor — over one uniform, fail-closed contract.",
-      "homepage": "https://github.com/ulpi-io/handoff",
+      "homepage": "https://github.com/ulpi-io/plugin-handoff",
       "license": "MIT",
       "keywords": ["handoff", "delegate", "codex", "grok", "kiro", "claude", "opencode", "cursor", "review", "build", "agents"]
     },

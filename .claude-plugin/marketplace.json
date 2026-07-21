@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "ulpi",
-  "description": "ULPI plugins for Claude Code — autonomous engineering and cross-agent build/review handoff. Each plugin lives in its own repo; this marketplace just references them.",
+  "description": "ULPI plugins for Claude Code — browser automation, autonomous engineering, and cross-agent build/review handoff. Each plugin lives in its own repo; this marketplace just references them.",
   "owner": {
     "name": "ulpi.io",
     "url": "https://github.com/ulpi-io"
@@ -28,6 +28,17 @@
       "homepage": "https://github.com/ulpi-io/skills-autonomous-engineering",
       "license": "MIT",
       "keywords": ["autonomous", "agents", "loops", "goals", "workflow", "delivery", "spec", "plan", "build", "test", "review", "ship"]
+    },
+    {
+      "name": "browse",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ulpi-io/plugin-browse.git"
+      },
+      "description": "Drive live websites and native apps, capture reusable QA flows, browse protected sites with camoufox, and run rendered SEO, AEO, and GEO audits.",
+      "homepage": "https://github.com/ulpi-io/plugin-browse",
+      "license": "MIT",
+      "keywords": ["browse", "browser", "automation", "qa", "stealth", "seo", "aeo", "geo", "claude", "codex"]
     }
   ]
 }

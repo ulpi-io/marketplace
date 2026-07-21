@@ -27,6 +27,18 @@
         "authentication": "ON_USE"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "browse",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ulpi-io/plugin-browse.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
     }
   ]
 }

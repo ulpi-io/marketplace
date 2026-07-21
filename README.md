@@ -21,6 +21,7 @@ one lives and ships from its own repository. Nothing is vendored or duplicated h
 |:--|:--|:--|
 | **`handoff`** | Hand off a **build** or **review** to another one-shot headless agent — Codex, Grok, Kiro, Claude, opencode, or Cursor — over a single uniform, fail-closed contract. | [ulpi-io/plugin-handoff](https://github.com/ulpi-io/plugin-handoff) |
 | **`autonomous-engineering`** | The software-delivery lifecycle as **autonomous, loop-driven phases** — spec → plan → build → simplify → test → review → performance → ship — with fail-closed gates, deterministic enforcement hooks, and a self-improving learn/map loop. | [ulpi-io/skills-autonomous-engineering](https://github.com/ulpi-io/skills-autonomous-engineering) |
+| **`browse`** | Drive live websites and native apps, capture reusable **QA flows**, handle protected sites with camoufox, and run rendered **SEO, AEO, and GEO** audits. | [ulpi-io/plugin-browse](https://github.com/ulpi-io/plugin-browse) |
 
 ---
 
@@ -32,6 +33,7 @@ one lives and ships from its own repository. Nothing is vendored or duplicated h
 /plugin marketplace add ulpi-io/marketplace
 /plugin install handoff@ulpi
 /plugin install autonomous-engineering@ulpi
+/plugin install browse@ulpi
 ```
 
 ### <img src="https://img.shields.io/badge/-Codex-000000?style=flat-square" height="18"/> Codex
@@ -40,6 +42,7 @@ one lives and ships from its own repository. Nothing is vendored or duplicated h
 codex plugin marketplace add ulpi-io/marketplace
 codex plugin add handoff@ulpi
 codex plugin add autonomous-engineering@ulpi
+codex plugin add browse@ulpi
 ```
 
 > Each plugin resolves straight from its own repo — updating a plugin means pushing to *its*

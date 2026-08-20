@@ -22,6 +22,7 @@ one lives and ships from its own repository. Nothing is vendored or duplicated h
 | **`handoff`** | Hand off a **build** or **review** to another one-shot headless agent — Codex, Grok, Kiro, Claude, opencode, or Cursor — over a single uniform, fail-closed contract. | [ulpi-io/plugin-handoff](https://github.com/ulpi-io/plugin-handoff) |
 | **`autonomous-engineering`** | The software-delivery lifecycle as **autonomous, loop-driven phases** — spec → plan → build → simplify → test → review → performance → ship — with fail-closed gates, deterministic enforcement hooks, and a self-improving learn/map loop. | [ulpi-io/skills-autonomous-engineering](https://github.com/ulpi-io/skills-autonomous-engineering) |
 | **`browse`** | Drive live websites and native apps, capture reusable **QA flows**, handle protected sites with camoufox, and run rendered **SEO, AEO, and GEO** audits. | [ulpi-io/plugin-browse](https://github.com/ulpi-io/plugin-browse) |
+| **`launch-on`** | Build **buyer-ready listings** across G2, Capterra, Trustpilot, AlternativeTo, SourceForge, TrustRadius and dozens more directories, then run grounded launches on **Product Hunt, Hacker News, X, and LinkedIn**. | [ulpi-io/plugin-launch-on](https://github.com/ulpi-io/plugin-launch-on) |
 
 ---
 
@@ -34,6 +35,7 @@ one lives and ships from its own repository. Nothing is vendored or duplicated h
 /plugin install handoff@ulpi
 /plugin install autonomous-engineering@ulpi
 /plugin install browse@ulpi
+/plugin install launch-on@ulpi
 ```
 
 ### <img src="https://img.shields.io/badge/-Codex-000000?style=flat-square" height="18"/> Codex
@@ -43,6 +45,7 @@ codex plugin marketplace add ulpi-io/marketplace
 codex plugin add handoff@ulpi
 codex plugin add autonomous-engineering@ulpi
 codex plugin add browse@ulpi
+codex plugin add launch-on@ulpi
 ```
 
 > Each plugin resolves straight from its own repo — updating a plugin means pushing to *its*

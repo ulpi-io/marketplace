@@ -39,6 +39,17 @@
       "homepage": "https://github.com/ulpi-io/plugin-browse",
       "license": "MIT",
       "keywords": ["browse", "browser", "automation", "qa", "stealth", "seo", "aeo", "geo", "claude", "codex"]
+    },
+    {
+      "name": "launch-on",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ulpi-io/plugin-launch-on.git"
+      },
+      "description": "Build buyer-ready product listings for G2, Capterra, Trustpilot, AlternativeTo, SourceForge, TrustRadius and dozens more directories, then run grounded launches on Product Hunt, Hacker News, X, and LinkedIn.",
+      "homepage": "https://github.com/ulpi-io/plugin-launch-on",
+      "license": "MIT",
+      "keywords": ["launch", "listing", "directories", "g2", "capterra", "trustpilot", "alternativeto", "product-hunt", "hacker-news", "linkedin", "marketing", "claude", "codex"]
     }
   ]
 }
